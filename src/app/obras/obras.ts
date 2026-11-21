@@ -2,8 +2,8 @@ import { Component } from '@angular/core';
 import { IonContent, IonHeader, IonTitle, IonToolbar } from '@ionic/angular';
 
 @Component({
-  selector: 'app-tab3',
+  selector: 'app-obras',
   imports: [IonHeader, IonToolbar, IonTitle, IonContent],
-  templateUrl: './tab3.html',
+  templateUrl: './obras.html',
 })
-export class Tab3Page {}
+export class ObrasPage {}
