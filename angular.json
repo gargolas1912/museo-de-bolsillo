@@ -7,7 +7,7 @@
   },
   "newProjectRoot": "projects",
   "projects": {
-    "museo-temp": {
+    "museo-de-bolsillo": {
       "projectType": "application",
       "schematics": {
         "@schematics/angular:component": {
@@ -96,10 +96,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "museo-temp:build:production"
+              "buildTarget": "museo-de-bolsillo:build:production"
             },
             "development": {
-              "buildTarget": "museo-temp:build:development"
+              "buildTarget": "museo-de-bolsillo:build:development"
             }
           },
           "defaultConfiguration": "development"
@@ -110,24 +110,24 @@
         "ionic-cordova-serve": {
           "builder": "@ionic/angular-toolkit:cordova-serve",
           "options": {
-            "cordovaBuildTarget": "museo-temp:ionic-cordova-build",
-            "devServerTarget": "museo-temp:serve"
+            "cordovaBuildTarget": "museo-de-bolsillo:ionic-cordova-build",
+            "devServerTarget": "museo-de-bolsillo:serve"
           },
           "configurations": {
             "production": {
-              "cordovaBuildTarget": "museo-temp:ionic-cordova-build:production",
-              "devServerTarget": "museo-temp:serve:production"
+              "cordovaBuildTarget": "museo-de-bolsillo:ionic-cordova-build:production",
+              "devServerTarget": "museo-de-bolsillo:serve:production"
             }
           }
         },
         "ionic-cordova-build": {
           "builder": "@ionic/angular-toolkit:cordova-build",
           "options": {
-            "browserTarget": "museo-temp:build"
+            "browserTarget": "museo-de-bolsillo:build"
           },
           "configurations": {
             "production": {
-              "browserTarget": "museo-temp:build:production"
+              "browserTarget": "museo-de-bolsillo:build:production"
             }
           }
         }
