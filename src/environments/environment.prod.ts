@@ -1,4 +1,4 @@
 export const environment = {
     production: true,
-    apiUrl: "assets/data/museo.json"
+    dataUrl: "assets/data/museo.json"
 };
