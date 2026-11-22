@@ -8,13 +8,12 @@
 App para explorar obras de arte, conocer a sus artistas y armar una colección personal.
 
 ## Fuente de datos
-API pública del Art Institute of Chicago (sin API key).
+JSON local con datos tomados del Art Institute of Chicago.
 - Base: `https://api.artic.edu/api/v1`
 - Obras: `/artworks?page=&limit=&fields=id,title,artist_title,date_display,image_id,style_title`
 - Búsqueda: `/artworks/search?q=`
 - Artistas: `/artists`
 - Imágenes: `https://www.artic.edu/iiif/2/{image_id}/full/400,/0/default.jpg`
-- Paginación: el campo `total_pages` para saber cuándo detener el infinite scroll.
 - Artistas: `title` (nombre individual o grupal), `birth_date`, `death_date`.
   Campo calculado: `century` (siglo), derivado de `birth_date` para el filtro.
 
