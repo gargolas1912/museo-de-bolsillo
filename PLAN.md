@@ -14,8 +14,7 @@ JSON local con datos tomados del Art Institute of Chicago.
 - Búsqueda: `/artworks/search?q=`
 - Artistas: `/artists`
 - Imágenes: `https://www.artic.edu/iiif/2/{image_id}/full/400,/0/default.jpg`
-- Artistas: `title` (nombre individual o grupal), `birth_date`, `death_date`.
-  Campo calculado: `century` (siglo), derivado de `birth_date` para el filtro.
+- Artistas: `title` (nombre individual o grupal), `birth_date`.
 
 ## Tabs
 | Tab | Ícono (Ionicons) |
@@ -29,7 +28,7 @@ JSON local con datos tomados del Art Institute of Chicago.
 |---|---|---|
 | ion-searchbar | Obras | buscar por título o artista |
 | ion-infinite-scroll | Obras | cargar más páginas |
-| ion-segment | Artistas | filtrar por siglo |
+| ion-segment | Artistas | ordenar por nombre o nacimiento |
 | ion-toast | Obras / Colección | confirmar agregar o quitar |
 | ion-card | Obras | imagen, título y año |
 | ion-modal | Obras / Artistas | detalle completo |
