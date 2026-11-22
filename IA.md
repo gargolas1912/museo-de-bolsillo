@@ -166,11 +166,20 @@ Máximo 50% del código generado por IA. Las tareas se marcaron como `[MANUAL]` 
 | tabs/, tab1/, tab2/, tab3/ | Esqueleto de 3 tabs genéricas | Renombré a obras, artistas y coleccion; cambié rutas, íconos, etiquetas y títulos |
 | app.routes.ts | Rutas con `loadComponent` | Rutas y redirecciones nuevas |
 | Renombrado museo-temp a museo-de-bolsillo | Ninguno | Lo hice yo (búsqueda y reemplazo) |
+| environment.ts, environment.prod.ts, angular.json (`fileReplacements`) | Ninguno (solo pistas) | Los escribí yo; corregí `apiUrl` a `dataUrl` en el de producción |
+| app.config.ts (`provideHttpClient`) y models/museo.ts | Interfaces y 2 líneas de configuración | Verifiqué los tipos contra mi JSON |
+| services/art.service.ts | Ninguno (solo pistas) | Lo escribí yo; corregí constructor, tipos y `map` |
+| obras.ts / artistas.ts | 1 línea (`next`) | El resto lo escribí yo; artistas lo hice sin fragmentos |
+| obras.html / artistas.html | Estructura base del HTML | Corregí bindings y condiciones, y escribí artistas completo |
+| museo.json | Ninguno (copié datos de la API) | Datos copiados por mí; filtré solo obras de dominio público |
+
+Decisiones: cambié de consumir la API a un JSON local por indicación del docente. Usé solo obras de dominio público.
 
 ## Problemas donde pedí ayuda a la IA (depuración)
 - La plantilla de Ionic instalaba Angular 22, incompatible con mi Node 22.16.0. Decidí usar Angular 21.
 - Error `edgesOut` de npm 10.9. Se resolvió con npm 11.6.2.
 
+
 ## Porcentaje aproximado IA vs. manual
-- Fase 1: IA ≈ 76% | Manual ≈ 24% (por líneas de código funcional; el proyecto base de Angular CLI y `ng add` no se cuentan, pero se declaran aquí).
+- Total acumulado: IA ≈ 60% | Manual ≈ 40% (por líneas de código funcional; el proyecto base de Angular CLI y `ng add` no se cuentan, pero se declaran aquí).
 - Cómo lo calculé: Cuenta las líneas de código de cada archivo generado por IA y escritos manualmente.

@@ -13,7 +13,7 @@ JSON local con datos tomados del Art Institute of Chicago.
 - Obras: `/artworks?page=&limit=&fields=id,title,artist_title,date_display,image_id,style_title`
 - Búsqueda: `/artworks/search?q=`
 - Artistas: `/artists`
-- Imágenes: `https://www.artic.edu/iiif/2/{image_id}/full/400,/0/default.jpg`
+- Imágenes: `https://www.artic.edu/iiif/2/{image_id}/full/803,/0/default.jpg` descargadas localmente, solamente dominio público
 - Artistas: `title` (nombre individual o grupal), `birth_date`.
 
 ## Tabs
