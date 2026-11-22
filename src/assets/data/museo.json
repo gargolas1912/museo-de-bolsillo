@@ -1,42 +1,147 @@
 {
   "obras": [
     {
-      "id": 2848,
-      "title": "Scene from Bohemian Life",
-      "date_display": "1855/57",
-      "artist_id": 37279,
-      "artist_title": "James McNeill Whistler",
-      "style_title": null,
-      "image_id": "15c13ae6-7fe8-d06b-7462-aee0c985b220"
+      "_score": 3497548,
+      "id": 28560,
+      "title": "The Bedroom",
+      "date_display": "1889",
+      "artist_id": 40610,
+      "artist_title": "Vincent van Gogh",
+      "style_title": "Post-Impressionism",
+      "image_id": "6644829f-f292-c5c4-a73c-0356a6fdbf0d"
     },
     {
-      "id": 4598,
-      "title": "Alfred Stieglitz and Georgia O'Keeffe, New York City",
-      "date_display": "1944",
-      "artist_id": 36004,
-      "artist_title": "Arnold Newman",
-      "style_title": null,
-      "image_id": "e125eedc-15aa-538a-d412-73485b78b2c9"
+      "_score": 2331698.8,
+      "id": 21023,
+      "title": "Buddha Shakyamuni Seated in Meditation (Dhyanamudra)",
+      "date_display": "Chola period, about 12th century",
+      "style_title": "South Asian",
+      "image_id": "0675f9a9-1a7b-c90a-3bb6-7f7be2afb678",
+      "artist_id": null,
+      "artist_title": null
     },
     {
-      "id": 2895,
-      "title": "Green Mountains, Canada",
-      "date_display": "1932",
-      "artist_id": 36062,
-      "artist_title": "Georgia O'Keeffe",
-      "style_title": "Modernism",
-      "image_id": "e358588d-f0b2-69a2-5b26-7d8594687a29"
+      "_score": 582924.7,
+      "id": 20684,
+      "title": "Paris Street; Rainy Day",
+      "date_display": "1877",
+      "artist_id": 3829,
+      "artist_title": "Gustave Caillebotte",
+      "style_title": "Impressionism",
+      "image_id": "f8fd76e9-c396-5678-36ed-6a348c904d27"
     },
     {
-      "id": 9021,
-      "title": "The Bewitched Mill",
-      "date_display": "1913",
-      "artist_id": 16157,
-      "artist_title": "Franz Marc",
-      "style_title": null,
-      "image_id": "6829aab0-8d0e-9438-aebf-a1a379572951"
+      "_score": 499649.72,
+      "id": 27992,
+      "title": "A Sunday on La Grande Jatte — 1884",
+      "date_display": "1884–86, border added 1888–89",
+      "artist_id": 40810,
+      "artist_title": "Georges Seurat",
+      "style_title": "Pointillism",
+      "image_id": "2d484387-2509-5e8e-2c43-22f9981972eb"
     },
     {
+      "_score": 233169.86,
+      "id": 75644,
+      "title": "Coronation Stone of Moctezuma Xocoyotzin",
+      "date_display": "c. 1503",
+      "artist_id": 29878,
+      "artist_title": "Mexica (Aztec)",
+      "style_title": "mexica (aztec)",
+      "image_id": "ea8c5d62-6ce8-88e8-feb1-e0053cf534c5"
+    },
+    {
+      "_score": 124912.43,
+      "id": 102611,
+      "title": "Veranda Post (Òpó Ògògá)",
+      "date_display": "1910-14",
+      "artist_id": 44236,
+      "artist_title": "Olowe of Ise",
+      "style_title": "yoruba",
+      "image_id": "fec5d023-0b46-45df-eb57-cbf64e24121d"
+    },
+    {
+      "_score": 73632.586,
+      "id": 89503,
+      "title": "Under the Wave off Kanagawa (Kanagawa oki nami ura), also known as The Great Wave, from the series \"Thirty-Six Views of Mount Fuji (Fugaku sanjurokkei)\"",
+      "date_display": "1830/33",
+      "artist_id": 31492,
+      "artist_title": "Katsushika Hokusai",
+      "style_title": "Japanese (culture or style)",
+      "image_id": "2fa24f36-cc26-41b6-4b49-12bba2a6c1c8"
+    },
+    {
+      "_score": 69950.96,
+      "id": 87479,
+      "title": "The Assumption of the Virgin",
+      "date_display": "1577–79",
+      "artist_id": 42134,
+      "artist_title": "Domenico Theotokópoulos, called El Greco",
+      "style_title": "Mannerism",
+      "image_id": "47fd1564-93f5-f30b-7786-013421133b4a"
+    },
+    {
+      "_score": 55516.637,
+      "id": 64818,
+      "title": "Stacks of Wheat (End of Summer)",
+      "date_display": "1890–91",
+      "artist_id": 35809,
+      "artist_title": "Claude Monet",
+      "style_title": "Impressionism",
+      "image_id": "a38e2828-ec6f-ece1-a30f-70243449197b"
+    },
+    {
+      "_score": 18488.37,
+      "id": 16568,
+      "title": "Water Lilies",
+      "date_display": "1906",
+      "artist_id": 35809,
+      "artist_title": "Claude Monet",
+      "style_title": "Impressionism",
+      "image_id": "3c27b499-af56-f0d5-93b5-a7f2f1ad5813"
+    },
+    {
+      "_score": 18046.154,
+      "id": 14655,
+      "title": "Two Sisters (On the Terrace)",
+      "date_display": "1881",
+      "artist_id": 36351,
+      "artist_title": "Pierre-Auguste Renoir",
+      "style_title": "Impressionism",
+      "image_id": "3a608f55-d76e-fa96-d0b1-0789fbc48f1e"
+    },
+    {
+      "_score": 17872.582,
+      "id": 80607,
+      "title": "Self-Portrait",
+      "date_display": "1887",
+      "artist_id": 40610,
+      "artist_title": "Vincent van Gogh",
+      "style_title": "Post-Impressionism",
+      "image_id": "47c5bcb8-62ef-e5d7-55e7-f5121f409a30"
+    },
+    {
+      "_score": 17833.066,
+      "id": 111442,
+      "title": "The Child's Bath",
+      "date_display": "1893",
+      "artist_id": 33890,
+      "artist_title": "Mary Cassatt",
+      "style_title": "Impressionism",
+      "image_id": "3b885ae0-4d46-5fe4-d70a-00474827f02c"
+    },
+    {
+      "_score": 17323.865,
+      "id": 61128,
+      "title": "At the Moulin Rouge",
+      "date_display": "1892–95",
+      "artist_id": 40869,
+      "artist_title": "Henri de Toulouse-Lautrec",
+      "style_title": "Post-Impressionism",
+      "image_id": "defb4004-b500-218d-3d9b-9a02423f097d"
+    },
+    {
+      "_score": 17129.535,
       "id": 16571,
       "title": "Arrival of the Normandy Train, Gare Saint-Lazare",
       "date_display": "1877",
@@ -46,114 +151,177 @@
       "image_id": "0f1cc0e0-e42e-be16-3f71-2022da38cb93"
     },
     {
-      "id": 16648,
-      "title": "Woman in Front of a Still Life by Cezanne",
-      "date_display": "1890",
-      "artist_id": 34611,
-      "artist_title": "Paul Gauguin",
+      "_score": 17002.068,
+      "id": 111436,
+      "title": "The Basket of Apples",
+      "date_display": "c. 1893",
+      "artist_id": 40482,
+      "artist_title": "Paul Cezanne",
       "style_title": "Post-Impressionism",
-      "image_id": "38f866cb-9000-de5a-e655-d3fb4d8dc056"
+      "image_id": "52ac8996-3460-cf71-cb42-5c4d0aa29b74"
     },
     {
-      "id": 24306,
-      "title": "Blue and Green Music",
-      "date_display": "1919–21",
-      "artist_id": 36062,
-      "artist_title": "Georgia O'Keeffe",
-      "style_title": "Modernism",
-      "image_id": "3ee54063-9d78-ee86-0103-b477d988a93f"
-    },
-    {
-      "id": 21967,
-      "title": "Plum Vase (Maebyeong) with Lotus Motif",
-      "date_display": "Goryeo dynasty (918–1392), 12th century",
-      "artist_id": null,
-      "artist_title": null,
-      "style_title": "Korean (culture or style)",
-      "image_id": "41ff85a8-4f36-53c6-9dca-f0ccc3185344"
-    },
-    {
-      "id": 24836,
-      "title": "Brushstroke with Spatter",
-      "date_display": "1966",
-      "artist_id": 35480,
-      "artist_title": "Roy Lichtenstein",
-      "style_title": "Pop Art",
-      "image_id": "f8dbda50-a10b-d0ff-a35c-24c2f9e733f1"
-    },
-    {
-      "id": 32630,
-      "title": "The Black Place",
-      "date_display": "1943",
-      "artist_id": 36062,
-      "artist_title": "Georgia O'Keeffe",
-      "style_title": "Modernism",
-      "image_id": "86c616d1-ebc3-14c5-328c-80b63ef9a320"
-    },
-    {
-      "id": 30629,
-      "title": "Tankard (Hanap) with Ships",
-      "date_display": "Ottoman dynasty (1299–1923), late 16th century",
-      "artist_id": 29882,
-      "artist_title": "Islamic",
-      "style_title": null,
-      "image_id": "22c5f7b7-01c1-eddd-1ed7-93b353409d68"
-    },
-    {
-      "id": 36678,
-      "title": "Girl with Cherries",
-      "date_display": "c. 1870",
-      "artist_id": 9960,
-      "artist_title": "Eva Gonzalès",
-      "style_title": "nineteenth century",
-      "image_id": "ec4367a5-52b8-79a5-7e7d-dbaff46d4f4e"
-    },
-    {
-      "id": 45860,
-      "title": "\"A\" and the Carpenter I",
-      "date_display": "1973",
-      "artist_id": 34656,
-      "artist_title": "Sam Gilliam",
-      "style_title": null,
-      "image_id": "ab8276f3-b112-6f17-b15a-b1200db5d434"
-    },
-    {
-      "id": 41375,
-      "title": "Flowers",
-      "date_display": "n.d.",
-      "artist_id": 23004,
-      "artist_title": "Suiseki Sato",
-      "style_title": "Japanese (culture or style)",
-      "image_id": "ef8c97a5-b0ca-9d2b-fd09-7463d1201567"
-    },
-    {
-      "id": 47141,
-      "title": "Nude Seated in a Bathtub",
-      "date_display": "1910",
-      "artist_id": 34316,
-      "artist_title": "Marcel Duchamp",
-      "style_title": null,
-      "image_id": "e438d818-9c7b-824a-74f9-5b1e663ad7a4"
-    },
-    {
-      "id": 53058,
-      "title": "Forêt de Compiègne",
-      "date_display": "1885",
+      "_score": 16750.982,
+      "id": 11723,
+      "title": "Woman at Her Toilette",
+      "date_display": "1875–80",
       "artist_id": 35834,
       "artist_title": "Berthe Morisot",
       "style_title": "Impressionism",
-      "image_id": "bfc9b17a-cc18-7bd3-4d78-e925bb1a8b27"
+      "image_id": "78c80988-6524-cec7-c661-a4c0a706d06f"
     },
     {
-      "id": 55341,
-      "title": "Breton Bather",
-      "date_display": "1886/87",
-      "artist_id": 34611,
-      "artist_title": "Paul Gauguin",
-      "style_title": null,
-      "image_id": "d9cbc708-6974-6429-f62b-86b8acc8374a"
+      "_score": 16678.455,
+      "id": 15468,
+      "title": "Saint George and the Dragon",
+      "date_display": "1434–35",
+      "artist_id": 16414,
+      "artist_title": "Bernat Martorell",
+      "style_title": "Renaissance",
+      "image_id": "8a0e4ac9-43ea-bc3e-884b-ee27f8a10501"
     },
     {
+      "_score": 16588.695,
+      "id": 90048,
+      "title": "Distant View of Niagara Falls",
+      "date_display": "1830",
+      "artist_id": 34007,
+      "artist_title": "Thomas Cole",
+      "image_id": "18092196-50ae-3ff1-9205-1b3110e966c3",
+      "style_title": null
+    },
+    {
+      "_score": 16343.263,
+      "id": 14598,
+      "title": "The Beach at Sainte-Adresse",
+      "date_display": "1867",
+      "artist_id": 35809,
+      "artist_title": "Claude Monet",
+      "style_title": "Impressionism",
+      "image_id": "95be2572-b53d-8e7b-abc9-10eb48d4fa5d"
+    },
+    {
+      "_score": 16166.734,
+      "id": 80084,
+      "title": "The Crucifixion",
+      "date_display": "1627",
+      "artist_id": 42406,
+      "artist_title": "Francisco de Zurbarán",
+      "style_title": "Renaissance",
+      "image_id": "c8ee825f-bc8c-c76b-1f05-5d692d9a6b47"
+    },
+    {
+      "_score": 16149.228,
+      "id": 8991,
+      "title": "Improvisation No. 30 (Cannons)",
+      "date_display": "1913",
+      "artist_id": 35188,
+      "artist_title": "Vasily Kandinsky",
+      "style_title": "Modernism",
+      "image_id": "b5bc6b66-9e6e-fe57-dcec-fc49e820e904"
+    },
+    {
+      "_score": 16139.811,
+      "id": 25865,
+      "title": "The Herring Net",
+      "date_display": "1885",
+      "artist_id": 34988,
+      "artist_title": "Winslow Homer",
+      "style_title": "Impressionism",
+      "image_id": "5dca7347-c6dc-24dd-d073-d705b9cdc575"
+    },
+    {
+      "_score": 16074.085,
+      "id": 154235,
+      "title": "The Girl by the Window",
+      "date_display": "1893",
+      "artist_id": 44014,
+      "artist_title": "Edvard Munch",
+      "style_title": "Post-Impressionism",
+      "image_id": "d7df2633-3b40-f570-c906-211503a37cde"
+    },
+    {
+      "_score": 15915.53,
+      "id": 16487,
+      "title": "The Bay of Marseille, Seen from L'Estaque",
+      "date_display": "c. 1885",
+      "artist_id": 40482,
+      "artist_title": "Paul Cezanne",
+      "style_title": "Post-Impressionism",
+      "image_id": "d4ca6321-8656-3d3f-a362-2ee297b2b813"
+    },
+    {
+      "_score": 15909.478,
+      "id": 59847,
+      "title": "Cupid Chastised",
+      "date_display": "1613",
+      "artist_id": 41483,
+      "artist_title": "Bartolomeo Manfredi",
+      "style_title": "Renaissance",
+      "image_id": "0f951635-312c-0829-451b-553f461c5518"
+    },
+    {
+      "_score": 15879.477,
+      "id": 869,
+      "title": "The Watermill with the Great Red Roof",
+      "date_display": "c. 1665",
+      "artist_id": 34954,
+      "artist_title": "Meindert Hobbema",
+      "style_title": "Realism",
+      "image_id": "237c25a2-6051-a8e7-1610-a01938d4deab"
+    },
+    {
+      "_score": 15751.313,
+      "id": 43714,
+      "title": "E10: English Dining Room of the Georgian Period, 1770–90",
+      "date_display": "c. 1937",
+      "artist_id": 26086,
+      "artist_title": "Narcissa Thorne",
+      "style_title": "georgian",
+      "image_id": "0a2d277c-34e2-8c29-e142-4daea2546217"
+    },
+    {
+      "_score": 15720.123,
+      "id": 61603,
+      "title": "Ballet at the Paris Opéra",
+      "date_display": "1877",
+      "artist_id": 40543,
+      "artist_title": "Hilaire Germain Edgar Degas",
+      "style_title": "Impressionism",
+      "image_id": "cb34b0a8-bc51-d063-aab1-47c7debf3a7b"
+    },
+    {
+      "_score": 15695.106,
+      "id": 156538,
+      "title": "Chicago Stock Exchange Trading Room: Reconstruction at the Art Institute of Chicago",
+      "date_display": "1893/94 (original built)\n1972 (original demolished)\n1976/77 (reconstructed)",
+      "artist_id": 30393,
+      "artist_title": "Adler & Sullivan, Architects",
+      "image_id": "47b28b55-ced6-502d-f111-fbe0033f8dc8",
+      "style_title": null
+    },
+    {
+      "_score": 15629.991,
+      "id": 69780,
+      "title": "The Fountain, Villa Torlonia, Frascati, Italy",
+      "date_display": "1907",
+      "artist_id": 36540,
+      "artist_title": "John Singer Sargent",
+      "style_title": "Impressionism",
+      "image_id": "3f9aa9db-61e1-7060-fdb0-bfd7e41ddd08"
+    },
+    {
+      "_score": 15598.382,
+      "id": 109819,
+      "title": "Lozenge Composition with Yellow, Black, Blue, Red, and Gray",
+      "date_display": "1921",
+      "artist_id": 17549,
+      "artist_title": "Piet Mondrian",
+      "style_title": "Modernism",
+      "image_id": "25f660ee-f1db-d13b-42a5-56df97c98ba7"
+    },
+    {
+      "_score": 15594.371,
       "id": 56905,
       "title": "Nocturne: Blue and Gold—Southampton Water",
       "date_display": "1872",
@@ -163,202 +331,74 @@
       "image_id": "50034c7f-ce51-00f1-430e-a6f7efc233fc"
     },
     {
-      "id": 59788,
-      "title": "Driftwood #1, Maine",
-      "date_display": "1928",
-      "artist_id": 36816,
-      "artist_title": "Paul Strand",
-      "style_title": "avant-garde",
-      "image_id": "ca1ab27c-390c-7cd8-6e71-99c33983dc99"
-    },
-    {
-      "id": 57211,
-      "title": "East River",
-      "date_display": "1959",
-      "artist_id": 35235,
-      "artist_title": "Ellsworth Kelly",
-      "style_title": null,
-      "image_id": "2d98899d-b5c8-7e1a-260d-6e084f664863"
-    },
-    {
-      "id": 62290,
-      "title": "Untitled",
-      "date_display": "1948/49",
-      "artist_id": 33229,
-      "artist_title": "Willem de Kooning",
-      "style_title": null,
-      "image_id": "f0301889-43d7-1da4-b0a1-a43fb7980c2e"
-    },
-    {
-      "id": 61428,
-      "title": "Cow's Skull with Calico Roses",
-      "date_display": "1931",
-      "artist_id": 36062,
-      "artist_title": "Georgia O'Keeffe",
-      "style_title": "Modernism",
-      "image_id": "9ae64560-a416-ec19-851a-c76c5ca3c64f"
-    },
-    {
-      "id": 64276,
-      "title": "...And the Home of the Brave",
-      "date_display": "1931",
-      "artist_id": 6512,
-      "artist_title": "Charles Demuth",
-      "style_title": "Modernism",
-      "image_id": "f70f3419-2911-ace8-469e-a997aa001b0a"
-    },
-    {
-      "id": 63911,
-      "title": "Iris",
-      "date_display": "1928",
-      "artist_id": 36816,
-      "artist_title": "Paul Strand",
-      "style_title": "avant-garde",
-      "image_id": "5a4530b6-1b03-5706-a6ff-94ea37f5ef8c"
-    },
-    {
-      "id": 64936,
-      "title": "Relief Showing the Head of a Winged Genius",
-      "date_display": "Neo–Assyrian Period, reign of King Ashurnasirpal II (883–859 BCE)",
-      "artist_id": 117242,
-      "artist_title": "Neo-Assyrian",
-      "style_title": "late assyrian",
-      "image_id": "c78e7b95-0652-a2dd-05f6-f9b1d68ff24d"
-    },
-    {
-      "id": 65861,
-      "title": "Business",
-      "date_display": "1921",
-      "artist_id": 6512,
-      "artist_title": "Charles Demuth",
-      "style_title": "Modernism",
-      "image_id": "4d2cd77d-8bdf-d639-24f5-96bc8d97afd3"
-    },
-    {
-      "id": 65709,
-      "title": "The Artist in His Studio",
-      "date_display": "1865–66",
-      "artist_id": 37279,
-      "artist_title": "James McNeill Whistler",
+      "_score": 15577.386,
+      "id": 81558,
+      "title": "Acrobats at the Cirque Fernando (Francisca and Angelina Wartenberg)",
+      "date_display": "1879",
+      "artist_id": 36351,
+      "artist_title": "Pierre-Auguste Renoir",
       "style_title": "Impressionism",
-      "image_id": "e01a4f76-d089-8e22-8431-3488db37a293"
+      "image_id": "321c45f5-22a3-84a2-44cc-cf66642d4cf2"
     },
     {
-      "id": 65868,
-      "title": "Silver Sun",
-      "date_display": "1929",
-      "artist_id": 34279,
-      "artist_title": "Arthur Dove",
-      "style_title": "Modernism",
-      "image_id": "606cf106-daff-cd98-08a4-ab3f68e92d76"
+      "_score": 15439.716,
+      "id": 5848,
+      "title": "Landscape with Saint John on Patmos",
+      "date_display": "1640",
+      "artist_id": 36259,
+      "artist_title": "Nicolas Poussin",
+      "style_title": "Renaissance",
+      "image_id": "aa870b0d-5a1b-660a-6dc6-56c12109cf6e"
     },
     {
-      "id": 65864,
-      "title": "Lantern",
-      "date_display": "c. 1922",
-      "artist_id": 34279,
-      "artist_title": "Arthur Dove",
-      "style_title": "Modernism",
-      "image_id": "171f6ed5-30f8-c0cb-abdd-fb9d2b5939b7"
+      "_score": 15423.081,
+      "id": 4796,
+      "title": "Fishing Boats with Hucksters Bargaining for Fish",
+      "date_display": "1837–38",
+      "artist_id": 37043,
+      "artist_title": "Joseph Mallord William Turner",
+      "style_title": "19th century",
+      "image_id": "8641479e-c93e-f1a8-9925-19be061706da"
     },
     {
-      "id": 65871,
-      "title": "From a Wasp",
-      "date_display": "c. 1914",
-      "artist_id": 34279,
-      "artist_title": "Arthur Dove",
-      "style_title": "Modernism",
-      "image_id": "6d5efb04-82ef-ff76-5700-8ba9f39aa00a"
+      "_score": 15411.74,
+      "id": 109780,
+      "title": "Love of Winter",
+      "date_display": "1914",
+      "artist_id": 33591,
+      "artist_title": "George Wesley Bellows",
+      "style_title": "Impressionism",
+      "image_id": "18ab0c35-e35c-0216-9afd-f93357920db1"
     },
     {
-      "id": 65887,
-      "title": "Dogs Chasing Each Other",
-      "date_display": "1929",
-      "artist_id": 34279,
-      "artist_title": "Arthur Dove",
-      "style_title": "Modernism",
-      "image_id": "df5bd0ef-ed12-9397-326f-62bdf78d57e6"
+      "_score": 15402.792,
+      "id": 14572,
+      "title": "The Millinery Shop",
+      "date_display": "1879-86",
+      "artist_id": 40543,
+      "artist_title": "Hilaire Germain Edgar Degas",
+      "style_title": "Impressionism",
+      "image_id": "6f513908-03cc-b974-633b-adfce56b7936"
     },
     {
-      "id": 65884,
-      "title": "Telegraph Pole",
-      "date_display": "1929",
-      "artist_id": 34279,
-      "artist_title": "Arthur Dove",
-      "style_title": "Modernism",
-      "image_id": "f4f3af3c-6ffd-15ff-9ef2-75fdd4a1a8c8"
+      "_score": 15398.656,
+      "id": 95998,
+      "title": "Old Man with a Gold Chain",
+      "date_display": "1631",
+      "artist_id": 40769,
+      "artist_title": "Rembrandt van Rijn",
+      "style_title": "Renaissance",
+      "image_id": "3eaab3a3-2b47-9fdd-121c-050f6b8d9ccb"
     },
     {
-      "id": 65893,
-      "title": "Cross and Weather Vane",
-      "date_display": "1935",
-      "artist_id": 34279,
-      "artist_title": "Arthur Dove",
-      "style_title": "Modernism",
-      "image_id": "804b0988-f9c5-9eec-0289-ec2076213cd6"
-    },
-    {
-      "id": 65908,
-      "title": "The Dark Mountain",
-      "date_display": "1909",
-      "artist_id": 34853,
-      "artist_title": "Marsden Hartley",
-      "style_title": "Modernism",
-      "image_id": "97314d3d-dc9b-fd8e-644e-eb5150f16721"
-    },
-    {
-      "id": 65906,
-      "title": "A Reasonable Facsimile",
-      "date_display": "1942",
-      "artist_id": 34279,
-      "artist_title": "Arthur Dove",
-      "style_title": "Modernism",
-      "image_id": "43697d3a-04bc-a8b4-dc9d-71e739b59b6c"
-    },
-    {
-      "id": 65920,
-      "title": "Provincetown",
-      "date_display": "1916",
-      "artist_id": 34853,
-      "artist_title": "Marsden Hartley",
-      "style_title": "Modernism",
-      "image_id": "f534bce3-4746-cba6-6c46-c37a7c9199fb"
-    },
-    {
-      "id": 65912,
-      "title": "Landscape no. 26",
-      "date_display": "1909–10",
-      "artist_id": 34853,
-      "artist_title": "Marsden Hartley",
-      "style_title": null,
-      "image_id": "d9b07617-7953-5ef1-6a0f-1f593baf06a1"
-    },
-    {
-      "id": 65930,
-      "title": "Still Life No. 15",
-      "date_display": "c. 1917",
-      "artist_id": 34853,
-      "artist_title": "Marsden Hartley",
-      "style_title": "Modernism",
-      "image_id": "2a328b12-cb68-19e8-3843-b2160f007813"
-    },
-    {
-      "id": 65925,
-      "title": "The Last of New England—The Beginning of New Mexico",
-      "date_display": "1918–19",
-      "artist_id": 34853,
-      "artist_title": "Marsden Hartley",
-      "style_title": "Modernism",
-      "image_id": "75fc3e47-9b94-5838-25ea-6c24620765d0"
-    },
-    {
-      "id": 65940,
-      "title": "Still Life No. 3",
-      "date_display": "1923",
-      "artist_id": 34853,
-      "artist_title": "Marsden Hartley",
-      "style_title": "Modernism",
-      "image_id": "77b96ea2-dbe8-49a1-6a50-507c477fa456"
+      "_score": 15316.469,
+      "id": 20579,
+      "title": "Hercules and the Lernaean Hydra",
+      "date_display": "1875–76",
+      "artist_id": 35824,
+      "artist_title": "Gustave Moreau",
+      "style_title": "nineteenth century",
+      "image_id": "2ae64c8a-266d-470a-a25a-c83127564636"
     }
   ],
 
