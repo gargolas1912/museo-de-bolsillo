@@ -5,5 +5,18 @@
 </ion-header>
 
 <ion-content>
-  <p class="ion-padding">Contenido de la pestaña 2</p>
+  <ion-spinner *ngIf="cargando"></ion-spinner>
+
+  <ion-text color="danger" *ngIf="hayError">
+    <p>Error de carga</p>
+  </ion-text>
+
+  <ion-list *ngIf="!cargando && !hayError">
+    <ion-item *ngFor="let artista of artistas">
+      <ion-label>
+        <h2>{{artista.title}}</h2>
+        <p>{{artista.birth_date ?? 'Año de nacimiento desconocido'}}</p>
+      </ion-label>
+    </ion-item>
+  </ion-list>
 </ion-content>
