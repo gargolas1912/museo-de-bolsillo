@@ -11,12 +11,22 @@
     <p>Error de carga</p>
   </ion-text>
 
-  <ion-list *ngIf="!cargando && !hayError">
-    <ion-item *ngFor="let obra of obras">
-      <ion-label>
-        <h2>{{obra.title}}</h2>
-        <p>{{obra.artist_title ?? 'Artista desconocido'}}</p>
-      </ion-label>
-    </ion-item>
-  </ion-list>
+  <div *ngIf="!cargando && !hayError">
+    <div class="galeria">
+      <ion-card *ngFor="let obra of obras">
+        <img [src]="'assets/img/'+obra.image_id + '.jpg'" [alt]="obra.title">
+        <ion-card-header>
+          <ion-card-title>
+            {{obra.title}}
+          </ion-card-title>
+          <ion-card-subtitle>
+            {{obra.artist_title ?? 'Autor desconocido'}}
+          </ion-card-subtitle>
+        </ion-card-header>
+        <ion-card-content>
+          {{obra.date_display}}
+        </ion-card-content>
+      </ion-card>
+    </div>
+  </div>
 </ion-content>

@@ -1,13 +1,13 @@
 import { Component, OnInit } from '@angular/core';
-import { IonContent, IonHeader, IonItem, IonLabel, IonList, IonSpinner, IonText, IonTitle, IonToolbar } from '@ionic/angular';
+import { IonContent, IonHeader, IonItem, IonLabel, IonList, IonSpinner, IonText, IonTitle, IonToolbar, IonCard, IonCardHeader, IonCardTitle, IonCardSubtitle, IonCardContent } from '@ionic/angular';
 import { ArtService } from '../services/art.service';
 import { Obra } from '../models/museo';
 import { NgFor, NgIf } from '@angular/common';
 
 @Component({
   selector: 'app-obras',
-  imports: [NgFor, NgIf, IonHeader, IonToolbar, IonTitle, IonContent, IonSpinner, IonList, IonItem, IonLabel, IonText],
-  templateUrl: './obras.html',
+  imports: [NgFor, NgIf, IonHeader, IonToolbar, IonTitle, IonContent, IonSpinner, IonList, IonItem, IonLabel, IonText, IonCard, IonCardHeader, IonCardTitle, IonCardSubtitle, IonCardContent],
+  templateUrl: './obras.html', styleUrl: './obras.scss',
 })
 export class ObrasPage implements OnInit {
   cargando = true;
