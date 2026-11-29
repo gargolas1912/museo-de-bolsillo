@@ -12,8 +12,11 @@
   </ion-text>
 
   <div *ngIf="!cargando && !hayError">
+    <ion-searchbar (ionInput)="buscar($event)"
+      placeholder="Buscar por título o artista">
+    </ion-searchbar>
     <div class="galeria">
-      <ion-card *ngFor="let obra of obras">
+      <ion-card *ngFor="let obra of obrasFiltradas">
         <img [src]="'assets/img/'+obra.image_id + '.jpg'" [alt]="obra.title">
         <ion-card-header>
           <ion-card-title>
@@ -28,5 +31,8 @@
         </ion-card-content>
       </ion-card>
     </div>
+    <ion-text *ngIf="obrasFiltradas.length===0">
+        <p>No se encontraron datos</p>
+      </ion-text>
   </div>
 </ion-content>
