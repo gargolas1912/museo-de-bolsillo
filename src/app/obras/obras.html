@@ -16,7 +16,7 @@
       placeholder="Buscar por título o artista">
     </ion-searchbar>
     <div class="galeria">
-      <ion-card *ngFor="let obra of obrasFiltradas">
+      <ion-card *ngFor="let obra of obrasFiltradas | slice:0:cantidad">
         <img [src]="'assets/img/'+obra.image_id + '.jpg'" [alt]="obra.title">
         <ion-card-header>
           <ion-card-title>
@@ -31,6 +31,11 @@
         </ion-card-content>
       </ion-card>
     </div>
+    <ion-infinite-scroll (ionInfinite)="cargarMas($event)"
+    [disabled]="cantidad>=obrasFiltradas.length">
+      <ion-infinite-scroll-content loadingText="Cargando más obras...">
+      </ion-infinite-scroll-content>
+    </ion-infinite-scroll>
     <ion-text *ngIf="obrasFiltradas.length===0">
         <p>No se encontraron datos</p>
       </ion-text>

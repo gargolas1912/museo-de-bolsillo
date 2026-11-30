@@ -1,12 +1,12 @@
 import { Component, OnInit } from '@angular/core';
-import { IonSearchbar, IonContent, IonHeader, IonItem, IonLabel, IonList, IonSpinner, IonText, IonTitle, IonToolbar, IonCard, IonCardHeader, IonCardTitle, IonCardSubtitle, IonCardContent } from '@ionic/angular';
+import { InfiniteScrollCustomEvent, IonInfiniteScroll, IonInfiniteScrollContent, IonSearchbar, IonContent, IonHeader, IonItem, IonLabel, IonList, IonSpinner, IonText, IonTitle, IonToolbar, IonCard, IonCardHeader, IonCardTitle, IonCardSubtitle, IonCardContent } from '@ionic/angular';
 import { ArtService } from '../services/art.service';
 import { Obra } from '../models/museo';
-import { NgFor, NgIf } from '@angular/common';
+import { NgFor, NgIf, SlicePipe } from '@angular/common';
 
 @Component({
   selector: 'app-obras',
-  imports: [IonSearchbar, NgFor, NgIf, IonHeader, IonToolbar, IonTitle, IonContent, IonSpinner, IonList, IonItem, IonLabel, IonText, IonCard, IonCardHeader, IonCardTitle, IonCardSubtitle, IonCardContent],
+  imports: [IonInfiniteScroll, IonInfiniteScrollContent, SlicePipe, IonSearchbar, NgFor, NgIf, IonHeader, IonToolbar, IonTitle, IonContent, IonSpinner, IonList, IonItem, IonLabel, IonText, IonCard, IonCardHeader, IonCardTitle, IonCardSubtitle, IonCardContent],
   templateUrl: './obras.html', styleUrl: './obras.scss',
 })
 export class ObrasPage implements OnInit {
@@ -14,6 +14,8 @@ export class ObrasPage implements OnInit {
   hayError = false;
   obras: Obra[] = [];
   obrasFiltradas: Obra[] = [];
+  porPagina = 10;
+  cantidad = 10;
   constructor(private artService: ArtService) {}
   buscar(event: CustomEvent) {
     const texto = (event.detail.value ?? '').toLowerCase();
@@ -22,7 +24,13 @@ export class ObrasPage implements OnInit {
         obra.title.toLowerCase().includes(texto) ||
         (obra.artist_title ?? '').toLowerCase().includes(texto)
     );
+    this.cantidad=10;
   }
+
+cargarMas(event: InfiniteScrollCustomEvent) {
+  this.cantidad+=this.porPagina;
+  event.target.complete();
+}
 
   ngOnInit() {
     this.artService.getObras().subscribe({
