@@ -1,12 +1,14 @@
 import { Component, OnInit } from '@angular/core';
-import { InfiniteScrollCustomEvent, IonInfiniteScroll, IonInfiniteScrollContent, IonSearchbar, IonContent, IonHeader, IonItem, IonLabel, IonList, IonSpinner, IonText, IonTitle, IonToolbar, IonCard, IonCardHeader, IonCardTitle, IonCardSubtitle, IonCardContent } from '@ionic/angular';
+import { IonButton, IonIcon, IonToast, InfiniteScrollCustomEvent, IonInfiniteScroll, IonInfiniteScrollContent, IonSearchbar, IonContent, IonHeader, IonItem, IonLabel, IonList, IonSpinner, IonText, IonTitle, IonToolbar, IonCard, IonCardHeader, IonCardTitle, IonCardSubtitle, IonCardContent } from '@ionic/angular';
 import { ArtService } from '../services/art.service';
 import { Obra } from '../models/museo';
 import { NgFor, NgIf, SlicePipe } from '@angular/common';
+import { addIcons } from 'ionicons';
+import { heart, heartOutline } from 'ionicons/icons';
 
 @Component({
   selector: 'app-obras',
-  imports: [IonInfiniteScroll, IonInfiniteScrollContent, SlicePipe, IonSearchbar, NgFor, NgIf, IonHeader, IonToolbar, IonTitle, IonContent, IonSpinner, IonList, IonItem, IonLabel, IonText, IonCard, IonCardHeader, IonCardTitle, IonCardSubtitle, IonCardContent],
+  imports: [IonButton, IonIcon, IonToast, IonInfiniteScroll, IonInfiniteScrollContent, SlicePipe, IonSearchbar, NgFor, NgIf, IonHeader, IonToolbar, IonTitle, IonContent, IonSpinner, IonList, IonItem, IonLabel, IonText, IonCard, IonCardHeader, IonCardTitle, IonCardSubtitle, IonCardContent],
   templateUrl: './obras.html', styleUrl: './obras.scss',
 })
 export class ObrasPage implements OnInit {
@@ -16,7 +18,11 @@ export class ObrasPage implements OnInit {
   obrasFiltradas: Obra[] = [];
   porPagina = 10;
   cantidad = 10;
-  constructor(private artService: ArtService) {}
+  toastAbierto=false;
+  toastMensaje='';
+  constructor(private artService: ArtService) {
+    addIcons({heart, heartOutline})
+  }
   buscar(event: CustomEvent) {
     const texto = (event.detail.value ?? '').toLowerCase();
     this.obrasFiltradas = this.obras.filter(
@@ -37,5 +43,15 @@ cargarMas(event: InfiniteScrollCustomEvent) {
       next: (lista) => {this.obras = lista; this.cargando=false; this.obrasFiltradas = lista},
       error: () => {this.hayError=true; this.cargando=false}
     });
+  }
+
+  esFavorita(obra: Obra): boolean {
+    return this.artService.esFavorita(obra);
+  }
+
+  alternarFavorito(obra: Obra) {
+    const quedoFavorita = this.artService.alternarFavorito(obra);
+    this.toastMensaje = quedoFavorita ? 'Añadido a favoritos' : 'Eliminado de favoritos';
+    this.toastAbierto = true;
   }
 }

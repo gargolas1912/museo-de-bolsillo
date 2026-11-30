@@ -28,6 +28,9 @@
         </ion-card-header>
         <ion-card-content>
           {{obra.date_display}}
+          <ion-button (click)="alternarFavorito(obra)" fill="clear" aria-label>
+            <ion-icon slot="icon-only" [name]="esFavorita(obra) ? 'heart' : 'heart-outline'"></ion-icon>
+          </ion-button>
         </ion-card-content>
       </ion-card>
     </div>
@@ -40,4 +43,11 @@
         <p>No se encontraron datos</p>
       </ion-text>
   </div>
+  <ion-toast
+    [isOpen]="toastAbierto"
+    [message]="toastMensaje"
+    [duration]="2000"
+    position="top"
+    (didDismiss)="toastAbierto = false">
+  </ion-toast>
 </ion-content>
