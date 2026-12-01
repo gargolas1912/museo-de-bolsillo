@@ -1,5 +1,5 @@
 import { Component, OnInit } from '@angular/core';
-import { IonModal, IonButtons, IonButton, IonIcon, IonToast, InfiniteScrollCustomEvent, IonInfiniteScroll, IonInfiniteScrollContent, IonSearchbar, IonContent, IonHeader, IonItem, IonLabel, IonList, IonSpinner, IonText, IonTitle, IonToolbar, IonCard, IonCardHeader, IonCardTitle, IonCardSubtitle, IonCardContent } from '@ionic/angular';
+import { IonModal, IonButtons, IonButton, IonIcon, IonToast, InfiniteScrollCustomEvent, IonInfiniteScroll, IonInfiniteScrollContent, IonSearchbar, IonContent, IonHeader, IonSpinner, IonText, IonTitle, IonToolbar, IonCard, IonCardHeader, IonCardTitle, IonCardSubtitle, IonCardContent } from '@ionic/angular';
 import { ArtService } from '../services/art.service';
 import { Obra } from '../models/museo';
 import { NgFor, NgIf, SlicePipe } from '@angular/common';
@@ -8,7 +8,7 @@ import { heart, heartOutline } from 'ionicons/icons';
 
 @Component({
   selector: 'app-obras',
-  imports: [IonModal, IonButtons, IonButton, IonIcon, IonToast, IonInfiniteScroll, IonInfiniteScrollContent, SlicePipe, IonSearchbar, NgFor, NgIf, IonHeader, IonToolbar, IonTitle, IonContent, IonSpinner, IonList, IonItem, IonLabel, IonText, IonCard, IonCardHeader, IonCardTitle, IonCardSubtitle, IonCardContent],
+  imports: [IonModal, IonButtons, IonButton, IonIcon, IonToast, IonInfiniteScroll, IonInfiniteScrollContent, SlicePipe, IonSearchbar, NgFor, NgIf, IonHeader, IonToolbar, IonTitle, IonContent, IonSpinner, IonText, IonCard, IonCardHeader, IonCardTitle, IonCardSubtitle, IonCardContent],
   templateUrl: './obras.html', styleUrl: './obras.scss',
 })
 export class ObrasPage implements OnInit {
