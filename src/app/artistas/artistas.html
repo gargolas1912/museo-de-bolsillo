@@ -12,11 +12,31 @@
   </ion-text>
 
   <ion-list *ngIf="!cargando && !hayError">
-    <ion-item *ngFor="let artista of artistas">
+    <ion-item button (click)="verDetalle(artista)" *ngFor="let artista of artistas">
       <ion-label>
         <h2>{{artista.title}}</h2>
         <p>{{artista.birth_date ?? 'Año de nacimiento desconocido'}}</p>
       </ion-label>
     </ion-item>
   </ion-list>
+  <ion-modal [isOpen]="modalAbierto" (didDismiss)="modalAbierto=false">
+    <ng-template>
+      <ion-header>
+      <ion-toolbar>
+        <ion-title>Detalle</ion-title>
+        <ion-buttons slot="end">
+          <ion-button (click)="modalAbierto = false">Cerrar</ion-button>
+        </ion-buttons>
+      </ion-toolbar>
+    </ion-header>
+    <ion-content class="ion-padding">
+      <div *ngIf="artistaSeleccionado as artista">
+        <h2>{{artista.title}}</h2>
+        <p>{{artista.birth_date ?? 'Fecha de nacimiento desconocida'}}</p>
+        <p [innerHTML]="artista.description"></p>
+        <p *ngIf="!artista.description">No hay descripción disponible</p>
+      </div>
+    </ion-content>
+    </ng-template>
+  </ion-modal>
 </ion-content>
