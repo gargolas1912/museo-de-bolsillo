@@ -172,14 +172,29 @@ Máximo 50% del código generado por IA. Las tareas se marcaron como `[MANUAL]` 
 | obras.ts / artistas.ts | 1 línea (`next`) | El resto lo escribí yo; artistas lo hice sin fragmentos |
 | obras.html / artistas.html | Estructura base del HTML | Corregí bindings y condiciones, y escribí artistas completo |
 | museo.json | Ninguno (copié datos de la API) | Datos copiados por mí; filtré solo obras de dominio público |
+| obras.scss y coleccion.scss | Estilos de las tarjetas y de la cuadrícula | Los copié y conecté con `styleUrl` |
+| obras.html (tarjetas) | Pistas de estructura | Lo escribí yo; corregí la ruta de la imagen (`image_id`) y las partes de la tarjeta |
+| `buscar()` en obras.ts | Fragmento de 8 líneas, tras pistas y pseudocódigo | Lo escribí yo y corregí el placeholder y el mensaje de "sin resultados" |
+| Scroll infinito | Una línea (`[disabled]`) | `cargarMas`, las propiedades y la plantilla los escribí yo |
+| Favoritos en art.service.ts | Los métodos `esFavorita` y `alternarFavorito` (12 líneas) | La propiedad `favoritos` y `getFavoritos` los escribí yo |
+| Favoritos y toast en obras.ts y obras.html | Esqueleto con huecos | Completé los métodos, las propiedades y los atributos del `ion-toast` |
+| coleccion.ts y coleccion.html | Ninguno (pistas) | Los escribí yo y corregí los nombres de la variable del `*ngFor` y las propiedades que no existían |
+| Modal de Obras | Estructura con huecos | Escribí `verDetalle`, las propiedades y el contenido; corregí la declaración de `obraSeleccionada` |
+| Modal de Artistas | Ninguno (pistas) | Lo escribí yo completo siguiendo la estructura del modal de obras |
 
 Decisiones: cambié de consumir la API a un JSON local por indicación del docente. Usé solo obras de dominio público.
 
 ## Problemas donde pedí ayuda a la IA (depuración)
 - La plantilla de Ionic instalaba Angular 22, incompatible con mi Node 22.16.0. Decidí usar Angular 21.
 - Error `edgesOut` de npm 10.9. Se resolvió con npm 11.6.2.
+- Varios errores de compilación (constructor, tipos, nombres de propiedades, `*ngIf` con `=`), corregidos con ayuda.
 
+## Cambio de enfoque
+Empecé consumiendo la API pública del museo y, por indicación del docente, cambié a un JSON local con una copia de los datos. Las imágenes también se guardaron en el proyecto.
 
 ## Porcentaje aproximado IA vs. manual
-- Total acumulado: IA ≈ 60% | Manual ≈ 40% (por líneas de código funcional; el proyecto base de Angular CLI y `ng add` no se cuentan, pero se declaran aquí).
+- Total acumulado al final del proyecto: IA ≈ 40% | Manual ≈ 60% (por líneas de código funcional; el proyecto base de Angular CLI y `ng add` no se cuentan, pero se declaran aquí).
 - Cómo lo calculé: Cuenta las líneas de código de cada archivo generado por IA y escritos manualmente.
+
+## No implementado
+`ion-segment` para ordenar artistas, `ion-chip` y guardado de favoritos en `localStorage`.
