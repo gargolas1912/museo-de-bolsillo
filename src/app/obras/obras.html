@@ -28,7 +28,7 @@
         </ion-card-header>
         <ion-card-content>
           {{obra.date_display}}
-          <ion-button (click)="alternarFavorito(obra)" fill="clear" aria-label>
+          <ion-button (click)="alternarFavorito(obra)" fill="clear" aria-label="Eliminar de favoritos">
             <ion-icon slot="icon-only" [name]="esFavorita(obra) ? 'heart' : 'heart-outline'"></ion-icon>
           </ion-button>
         </ion-card-content>
