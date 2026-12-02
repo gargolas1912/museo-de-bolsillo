@@ -8,7 +8,7 @@ Aplicación móvil hecha con Ionic y Angular para explorar obras de arte, conoce
 ## Fuente de datos
 - Los datos están en un archivo JSON local: `src/assets/data/museo.json`, con una muestra de 40 obras y un grupo de artistas.
 - Se copiaron una sola vez, en noviembre de 2026, desde la API pública del Art Institute of Chicago (https://api.artic.edu). Para las obras se usó el filtro de dominio público, así que todas las imágenes son CC0.
-- Las imágenes están en `src/assets/img/`, y cada archivo se llama como el `image_id` de su obra. Se descargaron con el script `scripts/descargar-imagenes.mjs`.
+- Las imágenes están en `src/assets/img/`, y cada archivo se llama como el `image_id` de su obra. Se descargaron manualmente.
 - La ruta del JSON está definida en `src/environments/environment.ts` y `src/environments/environment.prod.ts` (propiedad `dataUrl`). En el build de producción, Angular sustituye el primero por el segundo mediante `fileReplacements`.
 - Crédito: datos e imágenes del Art Institute of Chicago. En el detalle de cada obra se muestra la línea de crédito con el formato que pide el museo: *Artista. Título, Fecha. The Art Institute of Chicago.*
 
